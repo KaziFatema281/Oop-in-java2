@@ -1,0 +1,26 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "App",
+            "request": "launch",
+            "mainClass": "com.hospital/com.hospital.App",
+            "projectName": "hospital-management"
+        },
+        {
+            "type": "java",
+            "name": "Main",
+            "request": "launch",
+            "mainClass": "com.hospital/com.hospital.Main",
+            "projectName": "hospital-management"
+        },
+        {
+            "type": "java",
+            "name": "Run Hospital System",
+            "request": "launch",
+            "mainClass": "com.hospital.Main",
+            "projectName": "hospital-management"
+        }
+    ]
+}
